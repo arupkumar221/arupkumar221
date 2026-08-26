@@ -1,93 +1,200 @@
-<!-- ──────────────────────────────── -->
+# 👋 Hi, I'm Arup Kumar Dash
 
-<!--          PROFILE HEADER          -->
-
-<!-- ──────────────────────────────── -->
-
-<h1 align="center">Hi 👋, I'm Arup Kumar Dash</h1>
-<h3 align="center">Aspiring AWS & DevOps Engineer from India 🚀</h3>
+### ☁️ Aspiring DevOps & Cloud Engineer | AWS | Azure | Kubernetes
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arupkumar221&label=Profile%20Views&color=blue&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=arupkumar221&label=Profile%20Views&color=0e75b6&style=flat-square" />
 </p>
 
----
-
-<!-- ──────────────────────────────── -->
-
-<!--            BADGES                -->
-
-<!-- ──────────────────────────────── -->
-
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws"/>
-  <img src="https://img.shields.io/badge/DevOps-Engineer-blue?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/Linux-Admin-yellow?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/Terraform-IaC-purple?style=for-the-badge&logo=terraform"/>
+  <a href="https://github.com/arupkumar221">
+    <img src="https://img.shields.io/badge/GitHub-arupkumar221-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/arup-kumar-dash-389409322">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-* 🌱 Currently learning **AWS, DevOps & Cloud Technologies**
-* 👯 Looking to collaborate on **Cloud & DevOps Projects**
-* 🤝 Open to work & internships in **AWS / DevOps**
-* 💬 Ask me about **Terraform, AWS, Jenkins, Linux, Docker**
-* 📫 Email me: **[arupdash14@gmail.com](mailto:arupdash14@gmail.com)**
-* ⚡ Fun fact: *I love automating everything!*
+I'm an **Aspiring DevOps & Cloud Engineer** passionate about building, automating, and deploying cloud-native applications.
+
+* 🌱 Currently learning **AWS, Azure, Kubernetes & DevOps**
+* ☁️ Interested in **Cloud Infrastructure & Automation**
+* 🔧 Practicing **CI/CD, Infrastructure as Code & Containerization**
+* 🐳 Building applications using **Docker & Kubernetes**
+* 🏗️ Automating infrastructure with **Terraform**
+* 📊 Exploring **Monitoring with Prometheus & Grafana**
+* 🤝 Open to **DevOps opportunities, internships & collaborations**
+* ⚡ My mindset: **Learn → Build → Automate → Improve**
 
 ---
 
-## 🌐 Connect With Me
+## 🧰 Tech Stack
 
-<p align="left">
-<a href="https://www.linkedin.com/in/arup-kumar-dash-389409322" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="50"/>
-</a>
+### ☁️ Cloud
 
-<a href="https://github.com/arupkumar221" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" width="50"/>
-</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure" />
+</p>
+
+### ⚙️ DevOps & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,terraform,jenkins,ansible,nginx" />
+</p>
+
+### 🔄 CI/CD & Git
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions" />
+</p>
+
+### 📊 Monitoring
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+</p>
+
+### 💻 Development & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,mysql,postgresql,vscode" />
 </p>
 
 ---
 
-## 🛠️ Languages & Tools
+## 🔥 What I'm Currently Working On
+
+```text
+☁️ AWS & Azure
+      ↓
+🏗️ Terraform
+      ↓
+🐳 Docker
+      ↓
+☸️ Kubernetes / EKS
+      ↓
+🔄 CI/CD
+      ↓
+📊 Prometheus + Grafana
+      ↓
+🚀 Cloud-Native Deployment
+```
+
+---
+
+## 📌 Featured Projects
+
+### ☸️ AWS EKS Infrastructure with Terraform
+
+Infrastructure-as-Code project for provisioning and managing an AWS EKS environment.
+
+**Highlights:**
+
+* EKS cluster provisioning using Terraform
+* VPC, subnets and networking
+* Kubernetes Deployments & Services
+* Horizontal Pod Autoscaler
+* Cluster Autoscaler
+* LoadBalancer & Ingress
+* IAM & OIDC integration
+
+**Tech:** `AWS` `Terraform` `EKS` `Kubernetes` `Docker`
+
+---
+
+### 🚀 Cloud-Native DevOps Deployment Platform
+
+A DevOps project focused on automating application build, deployment and infrastructure management.
+
+**Highlights:**
+
+* Dockerized application
+* CI/CD pipeline
+* Infrastructure provisioning with Terraform
+* Kubernetes deployment
+* Container image management
+* Monitoring and observability
+
+**Tech:** `AWS` `Docker` `Kubernetes` `Terraform` `Jenkins`
+
+---
+
+### 🗳️ e-Voting Infrastructure with Terraform
+
+Infrastructure project demonstrating how Terraform can be used to provision and manage cloud resources for an application.
+
+**Tech:** `Terraform` `AWS` `Linux` `Git`
+
+---
+
+## 🔄 DevOps Journey
+
+```text
+Linux
+  ↓
+Git & GitHub
+  ↓
+AWS
+  ↓
+Docker
+  ↓
+Terraform
+  ↓
+Jenkins / GitHub Actions
+  ↓
+Kubernetes / EKS
+  ↓
+ArgoCD
+  ↓
+Prometheus + Grafana
+```
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,git,github,docker,kubernetes,jenkins,terraform,nginx,mysql,bash,vscode,html,css,nodejs,grafana" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=arupkumar221&show_icons=true&theme=tokyonight"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arupkumar221&layout=compact&theme=tokyonight"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=arupkumar221&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arupkumar221&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=arupkumar221&theme=tokyonight"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arupkumar221&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
+## 🎯 2026 Goals
 
-## 🛣️ DevOps Roadmap I'm Following
-
-* ✅ Linux (RHEL)
-* ✅ Git & GitHub
-* ✅ AWS (IAM, S3, EC2, VPC, CloudWatch)
-* 🔄 Docker & Containerization
-* 🔄 Jenkins (CI/CD)
-* 🔄 Terraform (IaC)
-* 🔄 Kubernetes (EKS)
-* 🔄 Monitoring: Grafana + Prometheus
+* [ ] Become a professional **DevOps Engineer**
+* [ ] Build production-ready **AWS projects**
+* [ ] Improve **Kubernetes & EKS** expertise
+* [ ] Master **Terraform & Infrastructure as Code**
+* [ ] Build advanced **CI/CD pipelines**
+* [ ] Learn **GitOps with ArgoCD**
+* [ ] Improve **Cloud Monitoring & Observability**
 
 ---
 
-### 🎯 Thank You for Visiting My Profile!
+## 🤝 Let's Connect
 
-⭐ Don't forget to **star** my repositories and connect with me on LinkedIn!
+<p align="center">
+  <a href="https://www.linkedin.com/in/arup-kumar-dash-389409322">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:arupdash14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
+
+<p align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**Learning Cloud ☁️ | Automating DevOps ⚙️ | Building the Future 🚀**
+
+</p>
